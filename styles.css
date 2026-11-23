@@ -62,3 +62,16 @@ nav {
 .navsvg:hover {
     transform: scale(110%);
 }
+
+.introtext {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    text-align: center;
+    background-image: url(assets/vehicles/l46CiCmOwIz9FLft6.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 95vh;
+    color: var(--white);
+}
