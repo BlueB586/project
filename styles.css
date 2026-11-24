@@ -63,6 +63,11 @@ nav {
     transform: scale(110%);
 }
 
+main {
+    display: flex;
+    flex-direction: column;
+}
+
 .introtext {
     display: flex;
     justify-content: center;
@@ -74,4 +79,116 @@ nav {
     background-size: cover;
     height: 95vh;
     color: var(--white);
+    margin-bottom: 60px;
+}
+
+.deals {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    margin: 60px;
+}
+.cardscontainer {
+    display: flex;
+    gap: 60px;
+}
+.dealsheader {
+    font-size: 60px;
+    font-style: italic;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 10px;
+    border: 2px solid #1e20228f;
+    border-radius: 15px;
+    background: linear-gradient(to bottom right, #bdbfc1, var(--white));
+    position: relative;
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+.linethrough {
+    text-decoration: line-through;
+    opacity: 0.5;
+    margin-right: 10px;
+}
+.cardprice {
+    text-align: center;
+}
+.finalprice {
+    font-weight: bold;
+}
+.cardimg {
+    width: 200px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #1e20228f;
+}
+.cardheader {
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--black);
+}
+.cardbutton {
+    justify-self: center;
+    align-self: center;
+    text-align: center;
+    width: 100px;
+    border: 2px solid #1e20228f;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #f46d0d, #ea2a0c);
+    color: var(--white);
+    padding: 10px;
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+.cardbutton:hover {
+    transform: scale(110%);
+    background: linear-gradient(135deg, #ea2a0c, #f46d0d);
+}
+.discountcontainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    position: absolute;
+    background: linear-gradient(to bottom right, #28dda1, rgb(0, 212, 0));
+    color: var(--white);
+    padding: 5px;
+    border-radius: 50%;
+    top: -10px;
+    left: -10px;
+}
+
+.card:hover {
+transform: scale(110%);
+box-shadow: 20px 20px 10px 0px rgba(0, 0, 0, 0.322);
+}
+.card:hover .discountcontainer {
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+0%{
+transform: scale(100%);
+}
+100% {
+transform: scale(108%);
+}
+}
+
+.browseall {
+    text-decoration: none;
+    font-size: 16px;
+    background: linear-gradient(135deg, var(--black), var(--gray));
+    border: none;
+}
+.browseall:hover {
+    background: linear-gradient(135deg, var(--gray), var(--black));
 }
