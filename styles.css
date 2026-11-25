@@ -192,3 +192,51 @@ transform: scale(108%);
 .browseall:hover {
     background: linear-gradient(135deg, var(--gray), var(--black));
 }
+
+.readmore {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    font-size: 25px;
+    text-align: center;
+    gap: 20px;
+}
+h2 {
+    font-weight: 500;
+}
+.boldtext {
+    font-weight: bold;
+}
+.readmorebutton {
+    text-decoration: none;
+    color: #D94E1F;
+    transition-duration: 0.3s;
+}
+.readmorebutton:hover {
+color: var(--black);
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #1E1E1E;
+    color: var(--white);
+    gap: 8px;
+}
+.footernav {
+    margin-top: 8px;
+}
+.footerlink {
+    text-decoration: none;
+    color: var(--white);
+}
+.footerlink:hover {
+    color: #e74d19;
+}
+small {
+    margin-top: 20px;
+    color: #ffffffbc;
+}
